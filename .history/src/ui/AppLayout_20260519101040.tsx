@@ -1,0 +1,21 @@
+import { Link, Outlet, useNavigation } from "react-router-dom";
+import Header from "./Header.tsx";
+import CartOverview from "../features/cart/CartOverview.tsx";
+import Loader from "./Loader.jsx";
+
+function AppLayout() {
+    const navigation = useNavigation();
+    const isPending = navigation.state === 'loading';
+  return (
+    <div className="layout">
+        {isPending && <Loader/>}
+      <Header />
+      <main>
+      <Outlet />
+      </main>
+      <CartOverview />
+    </div>
+  );
+}
+
+export default AppLayout;

@@ -1,0 +1,11 @@
+function Username() {
+  return (
+    <div className="hidden md:block">
+      <h1 className="text-xl font-bold text-yellow-700">
+        Welcome back, {!
+      </h1>
+    </div>
+  );
+}
+
+export default Username;

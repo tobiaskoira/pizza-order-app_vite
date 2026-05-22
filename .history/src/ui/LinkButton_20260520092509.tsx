@@ -1,0 +1,22 @@
+import { Link, useNavigate,} from "react-router-dom";
+export default function LinkButton({ children, ...rest }){
+const navigate = useNavigate();
+if (rest.to === "-1") {
+    return (
+        <button
+        onClick={() => navigate(-1)}
+     
+        className=" uppercase font-semibold bg- inline-block tracking-wide hover:bg-yellow-300 transition-colors duration-300">
+            {children}
+        </button>
+    );
+}
+  return (
+    
+
+        <Link to="to" {...rest} 
+        className=" uppercase font-semibold blue  inline-block tracking-wide hover:bg-yellow-300 transition-colors duration-300">
+            {children}
+        </Link>
+  );
+}

@@ -1,0 +1,31 @@
+import { useState } from 'react';
+
+function CreateUser() {
+  const [username, setUsername] = useState('');
+
+  function handleSubmit(e) {
+    e.preventDefault();
+  }
+
+  return (
+    <form onSubmit={handleSubmit}>
+      <p className='mb-4 text-sm text-stone-600 md:text-base'>👋 Welcome! Please start by telling us your name:</p>
+
+      <input
+        type="text"
+        placeholder="Your full name"
+        value={username}
+        onChange={(e) => setUsername(e.target.value)}
+        className='w-72 h-10 px-4 mb-4 border border-stone-300 rounded-md focus:outline-none focus:ring-2 focus:ring-yellow-500 focus:border-transparent'
+      />
+
+      {username !== '' && (
+        <div>
+          <button>Start ordering</button>
+        </div>
+      )}
+    </form>
+  );
+}
+
+export default CreateUser;

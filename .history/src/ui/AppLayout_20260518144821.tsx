@@ -1,0 +1,16 @@
+import { Link } from "react-router-dom";
+import Header from "./Header.tsx";
+import {CartOverview} from "../features/cart/CartOverview.tsx";
+
+function AppLayout({ children }) {
+  return (
+    <div>
+      <Header />
+      <main><h1>test</h1>
+      <Out</main>
+      <CartOverview />
+    </div>
+  );
+}
+
+export default AppLayout;

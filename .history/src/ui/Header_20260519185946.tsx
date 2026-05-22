@@ -1,0 +1,18 @@
+import { Link } from "react-router-dom";
+import SearchOrder from "../features/order/SearchOder";
+import Username from "../features/user/Username";
+function Header() {
+  return (
+    <header className="flex items-center justify-between p-4 x-4 bg-yellow-100 uppercase border-b-2 border-yellow-500 font-pizza ">
+
+        <Link to="/" className="tracking-widest">Fast React Pizza Company</Link>
+
+        <SearchOrder/>
+        <Username/>
+        <Link to="/order/new">Create Order</Link>
+     
+    </header>
+  )
+};
+
+export default Header;

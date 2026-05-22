@@ -1,0 +1,12 @@
+import { useDispatch } from "react-redux";
+import Button from "../../ui/Button";
+export default function UpdateItemQuantity({ pizzaId}) {
+    const dispatch = useDispatch();
+  return (
+    <div>
+       <Button type="small" onClick={() => dispatch({ type: 'cart/increaseItemQuantity', payload: { pizzaId, quantity: currentQuantity - 1 } })}>-</Button>
+
+      <Button type="small" onClick={() => dispatch({ type: 'cart/decreaseItemQuantity', payload: { pizzaId, quantity: currentQuantity + 1 } })}>+</Button> 
+    </div>
+  );
+}
